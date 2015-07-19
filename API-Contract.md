@@ -3,12 +3,12 @@
 #### Contents
 
 - [Guest Status](#guest-status)
-- Create Guest
-- Get One Guest
-- Get Current Guests
-- Notify Guest
-- Complete Guest
-- Update Estimate
+- [Create Guest](#create-guest)
+- [Get One Guest](#get-one-guest)
+- [Get Current Guests](#get-current-guests)
+- [Notify Guest](#notify-guest)
+- [Complete Guest](#complete-guest)
+- [Update Estimate](#update-estimate)
 
 #### Guest Status
 
