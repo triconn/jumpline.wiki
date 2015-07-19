@@ -2,7 +2,7 @@
 
 #### Contents
 
-- Guest Status
+- [Guest Status](#guest-status)
 - Create Guest
 - Get One Guest
 - Get Current Guests
@@ -208,10 +208,4 @@ Status: 200
     "estimatedAt": "2014-11-14T16:45:43Z"
   }
 }
-```
-
-## Edit the Wiki Locally
-
-```
-$ git clone https://triconn@bitbucket.org/triconn/iqueue-api.git/wiki
 ```
