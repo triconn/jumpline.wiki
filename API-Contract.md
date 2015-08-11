@@ -46,7 +46,6 @@ Status: 201
     "status": "new",
     "createdAt": "2014-11-14T16:29:21Z",
     "updatedAt": "2014-11-14T16:29:21Z",
-    "queuedAt": "2014-11-14T16:29:21Z",
     "estimatedAt": "2014-11-14T16:29:21Z"
   }
 }
@@ -75,7 +74,6 @@ Status: 200
     "status": "new",
     "createdAt": "2014-11-14T16:29:21Z",
     "updatedAt": "2014-11-14T16:29:21Z",
-    "queuedAt": "2014-11-14T16:29:21Z",
     "estimatedAt": "2014-11-14T16:29:21Z"
   }
 }
@@ -105,7 +103,6 @@ Status: 200
       "status": "new",
       "createdAt": "2014-11-14T16:29:21Z",
       "updatedAt": "2014-11-14T16:29:21Z",
-      "queuedAt": "2014-11-14T16:29:21Z",
       "estimatedAt": "2014-11-14T16:29:21Z"
     }, {
       "id": 2,
@@ -115,7 +112,6 @@ Status: 200
       "status": "notified",
       "createdAt": "2014-11-14T16:29:21Z",
       "updatedAt": "2014-11-14T16:29:21Z",
-      "queuedAt": "2014-11-14T16:29:21Z",
       "estimatedAt": "2014-11-14T16:29:21Z"
     }
   ]
@@ -145,7 +141,6 @@ Status: 200
     "status": "notified",
     "createdAt": "2014-11-14T16:29:21Z",
     "updatedAt": "2014-11-14T16:29:21Z",
-    "queuedAt": "2014-11-14T16:29:21Z",
     "estimatedAt": "2014-11-14T16:29:21Z"
   }
 }
@@ -174,7 +169,6 @@ Status: 200
     "status": "completed",
     "createdAt": "2014-11-14T16:29:21Z",
     "updatedAt": "2014-11-14T16:29:21Z",
-    "queuedAt": "2014-11-14T16:29:21Z",
     "estimatedAt": "2014-11-14T16:29:21Z"
   }
 }
@@ -204,7 +198,6 @@ Status: 200
     "status": "completed",
     "createdAt": "2014-11-14T16:29:21Z",
     "updatedAt": "2014-11-14T16:45:43Z",
-    "queuedAt": "2014-11-14T16:29:21Z",
     "estimatedAt": "2014-11-14T16:45:43Z"
   }
 }
